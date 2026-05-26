@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    line-height: 30px;
+}
+
+.nav-bar {
+    background-color: #3a512c;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #b4ce75;
+    padding: 10px;
+    position: relative;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+}
+
+
+.menu li a {
+    text-decoration: none;
+    padding: 8px 12px;
+    color: #b4ce75;
+}
+
+
+
+#menu-check {
+    display: none;
+    object-fit: cover;
+}
+
+.menu-icon {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+    user-select: none;
+    z-index: 999;
+}
+
+@media (max-width: 768px) {
+    .info-section {
+        flex-direction: column; 
+        padding: 20px;
+        gap: 20px;            
+    }
+
+    .info-image img {
+        width: 100%;        
+        max-width: 400px;
+    }
+}
+
+.main-content {
+    background-color: #eee5d2;
+}
+
+.footer {
+    background-color: #3a512c;
+    color: #b4ce75;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.ft-container {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.ft-container a {
+    text-decoration: none;
+    color: #b4ce75;
+}
+
+.social-icon a {
+    font-size: 20px;
+    margin: 5px;
+}
+
+.social-icon a i:hover {
+    transform: scale(1.2);
+}
+
+.ft-container a:hover {
+    color: #eee5d2;
+}
+
+.members {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    flex-wrap: wrap;
+    padding: 40px;
+}
+
+
+
+.member-box {
+    text-align: center;
+    margin: 10px;
+}
+
+.member-box img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: flex;
+    margin: 0 auto;
+}
+
+.info-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+    gap: 100px;
+}
+
+
+.info-text h1 {
+    color: #3a512c;
+    margin-bottom: 15px;
+}
+
+
+.info-image img {
+    width: 400px;
+    border-radius: 15px;
+}
+
+.one:hover,
+.two:hover,
+.three:hover,
+.four:hover {
+    transform: scale(1.2);
+    transition: transform 0.3s ease;
+}
+
+.one,
+.two,
+.three,
+.four {
+    transition: transform 0.3s ease;
+}
+.title{
+    color: #3a512c;
+    text-align: center;
+    padding-top: 50px;
+}
+.menu li a:hover {
+    background-color: #50704c;
+    border-radius: 5px;
+}

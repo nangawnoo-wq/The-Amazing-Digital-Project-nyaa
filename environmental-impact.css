@@ -1,0 +1,149 @@
+body {
+    background: #50704c;
+}
+ 
+.main-content {
+    background: #eee5d2;
+    padding: 40px 20px;
+}
+ 
+.content-row {
+    display: flex;
+    margin: 30px 0;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.4s ease;
+}
+ 
+.content-row-reverse {
+    flex-direction: row-reverse;
+}
+ 
+.box {
+    padding: 25px;
+    background: #b4ce75;
+}
+ 
+.image-box {
+    flex: 0.5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+ 
+.text-box {
+    flex: 1.5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+ 
+.image-box img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.5s ease;
+}
+ 
+.text-box h3 {
+    font-family: 'Merriweather', serif;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #3a512c;
+    border-bottom: 3px solid #b4ce75;
+    display: inline-block;
+}
+ 
+.text-box p {
+    font-weight: 300;
+    line-height: 1.7;
+    font-size: 15px;
+}
+ 
+.content-row:hover {
+    transform: translateY(-8px);
+}
+ 
+.content-row:hover img {
+    transform: scale(1.05);
+}
+ 
+@media(max-width: 768px) {
+    .content-row, .content-row.reverse {
+        flex-direction: column;
+    }
+ 
+    .image-box {
+        padding: 30px 10px 10px 10px;
+    }
+ 
+    .image-box img {
+        width: 220px;
+        height: 220px;
+    }
+ 
+    .text-box {
+        text-align: center;
+        padding: 20px;
+    }
+ 
+    .text-box h3 {
+        display: block;
+        width: fit-content;
+        margin: 0 auto 15px auto;
+    }
+}
+ 
+.faq-section {
+    background: #eee5d2;
+    padding: 40px 20px;
+    margin-top: 20px;
+}
+ 
+.faq-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: 'Merriweather', serif;
+    color: #3a512c;
+}
+ 
+.faq {
+    margin-bottom: 10px;
+    background: #b4ce75;
+    border-radius: 8px;
+    padding: 10px 15px;
+}
+ 
+summary {
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+}
+ 
+summary::-webkit-details-marker {
+    display: none;
+}
+ 
+summary::after {
+    content: "+";
+    float: right;
+    font-weight: bold;
+}
+ 
+details[open] summary::after {
+    content: "−";
+}
+ 
+.faq p {
+    margin-top: 10px;
+    background: #eee5d2;
+    padding: 10px;
+    border-left: 4px solid #b4ce75;
+    border-radius: 5px;
+}
+.menu li a:hover {
+    background-color: #50704c;
+    border-radius: 5px;
+}

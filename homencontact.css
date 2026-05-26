@@ -1,0 +1,384 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    line-height: 30px;
+}
+
+.nav-bar{
+    background-color: #3a512c;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #b4ce75;
+    padding: 10px;
+    position: relative;
+}
+
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    
+}
+.logo img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+.menu{
+    display: flex;
+}
+.menu li a {
+    text-decoration: none;
+    padding: 8px 12px;
+    color: #b4ce75;
+}
+#menu-check{
+    display: none;
+}
+.menu-icon{
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+    user-select: none;
+    z-index: 999;
+}
+ul{
+    list-style: none;
+}
+
+.hero-container{
+            position: relative;
+            background: url(hero-image.jpg) no-repeat;
+            background-size: cover;
+            height: 651px;
+            
+        }
+        .hero-content {
+            background-color: rgba(255, 255, 255, 0.5);
+            border-radius: 10px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            padding: 30px;
+            margin: 20px;
+        }
+       
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+}
+body{
+    background-color: #eee5d2;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+h3{
+    text-align: center;
+}
+.introduction{
+    padding: 20px;
+    border: 2px solid #3a512c;
+    border-radius: 5px 0px 5px 0px;
+    margin: 20px;
+    text-align: center;
+}
+.img img{
+    padding: 10px;
+    border: 2px solid #3a512c;
+    border-radius: 5px 0px 5px 0px;
+    margin: 10px;
+    width: 350px;
+    height: 300px;
+   
+    
+}
+.img {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid #b4ce75;
+    border-radius: 2.5px;
+}
+img:hover{
+    border: 4px solid #3a512c;
+}
+.row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.main-content h2{
+    text-align: center;
+}
+.main-content a{
+    text-decoration: none;
+    color: #b4ce75;
+}
+   
+ .submit input[type="submit"] {
+      background-color: #eee5d2;
+      color: #3a512c;
+      
+      padding: 10px;
+      border-radius: 5px;
+      
+    }
+
+.main-content a:hover{
+    color: #eee5d2;
+}
+.faq-section {
+    background: #eee5d2;
+    padding: 40px 20px;
+    margin-top: 20px;
+}
+
+.faq-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: 'Merriweather', serif;
+    color: #3a512c;
+}
+
+.faq {
+    margin-bottom: 10px;
+    background: #b4ce75;
+    color: #3a512c;
+    border-radius: 8px;
+    padding: 10px 15px;
+}
+
+summary {
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+summary::after {
+    content: "+";
+    float: right;
+    font-weight: bold;
+}
+
+details[open] summary::after {
+    content: "−";
+}
+.main-content{
+    border: 5px solid #3a512c ;
+    padding: 5px;
+    margin: 10px;
+    
+    color: #b4ce75;
+    background-color: #3a512c;
+}
+
+.faq p {
+    margin-top: 10px;
+    background: #eee5d2;
+    padding: 10px;
+    border-left: 4px solid #b4ce75;
+    border-radius: 5px;
+}
+.footer{
+    background-color: #3a512c;
+    color: #b4ce75 ;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    list-style: none;
+}
+ 
+.ft-container{
+    display: flex;
+    justify-content: space-evenly;
+}
+ 
+.ft-container a{
+    text-decoration: none;
+    color: #b4ce75 ;
+}
+ 
+.social-icon a{
+    font-size: 20px;
+    margin: 5px;
+}
+ 
+.social-icon a i:hover{
+    transform: scale(1.2);
+}
+ 
+.ft-container a:hover{
+    color: #eee5d2;
+}
+ 
+@media (max-width: 1024px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #50704c;
+  }
+
+  #menu-check:checked ~ .menu {
+    display: flex;
+  }
+}
+    
+.main-content1 {
+    background-color: #eee5d2;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact-info a {
+    color: #3a512c ; 
+    }
+
+.contact-card {
+    background-color: #b4ce75;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    max-width: 900px;
+    width: 100%;
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+}
+
+.contact-info {
+    flex: 1;
+    color: #3a512c;
+}
+
+.contact-info h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    text-align: left ;
+}
+
+.contact-info .sub-text {
+    font-size: 14px;
+    margin-bottom: 25px;
+    line-height: 20px;
+}
+
+.contact-info p {
+    margin-bottom: 20px;
+    line-height: 22px;
+}
+
+.contact-info p i {
+    margin-right: 8px;
+}
+
+
+
+.contact-form {
+    flex: 1.2;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    background-color: #eee5d2; 
+    border: 1px solid #eee5d2;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    color: #3a512c;
+}
+
+.submit-btn-container {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.contact-form input[type="submit"] {
+    background-color: #eee5d2;
+    color: #3a512c;
+    border: 1px solid #3a512c;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.contact-form input[type="submit"]:hover {
+    background-color: #3a512c;
+    color: #eee5d2;
+}
+
+@media (max-width: 768px) {
+    .menu-icon {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #50704c;
+    }
+
+   
+    #menu-check:checked ~ .menu {
+        display: flex;
+    }
+}
+@media (max-width: 1024px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #50704c;
+    z-index: 1000; 
+  }
+
+  #menu-check:checked ~ .menu {
+    display: flex;
+  }
+  
+  .menu li {
+    text-align: center;
+    padding: 10px 0;
+  }
+}
